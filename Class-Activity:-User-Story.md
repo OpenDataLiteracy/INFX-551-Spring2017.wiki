@@ -10,9 +10,9 @@ Instead - we try to atomize a user experience. In doing so we come up with simpl
 
 The three most basic elements of a user story are: 
 
-`Stakeholder` - the type of stakeholder might be a user, curators, administrator, etc. 
-`Feature` - this could be a feature of a dataset, a system, or service
-`Goal` - what is the stakeholder trying to achieve with the feature? 
+`Stakeholder` - the type of stakeholder might be a user, curators, administrator, etc.           
+`Feature` - this could be a feature of a dataset, a system, or service            
+`Goal` - what is the stakeholder trying to achieve with the feature?            
 
 **Templates**
 
