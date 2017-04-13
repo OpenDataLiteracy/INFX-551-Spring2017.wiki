@@ -6,7 +6,7 @@ There is nothing to install for Git itself...this is just the idea behind a 'rem
 
 Sign-up for an account here: [https://github.com/join?source=header-home](https://github.com/join?source=header-home) 
 
-And download the desktop application here: [](https://desktop.github.com/) 
+And download the desktop application here: [https://desktop.github.com/](https://desktop.github.com/) 
 
 
 I will go through a brief tutorial in class. 
