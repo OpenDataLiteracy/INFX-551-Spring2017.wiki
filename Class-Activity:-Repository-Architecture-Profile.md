@@ -27,8 +27,6 @@ Here is a template you can use:
 
 *Platform-Name*
 
-##Fedora:
-
 - Language of codebase: 
 - Current Release: 
 - Current release under use: 
