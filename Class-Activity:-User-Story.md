@@ -19,12 +19,12 @@ The three most basic elements of a user story are:
 A template for a user story goes something like this: 
 
 As a `user or stakeholder type`		
-I want `some feature`
-So that `some goal or value	`
+I want `some feature`                  
+So that `some goal or value`                 
 
-As a data user of the RecyDepo   
-I want to find all relevant datasets for the Pacific Northwest
-So that I can reliably compare recycling program policies, and outcomes for this region.		
+As a data user of the RecyDepo             
+I want to find all relevant datasets for the Pacific Northwest           
+So that I can reliably compare recycling program policies, and outcomes for this region.            		
 
 
 **Some variations on a theme.**
@@ -35,7 +35,7 @@ This is helpful for thinking about goals that may be shared across different use
 
 This variation of a user story goes something like:   
 
-In order to `achieve some business value`
-As a `stakeholder type`
-I want `some new system feature`
+In order to `achieve some business value`          
+As a `stakeholder type`         
+I want `some new system feature`           
 
