@@ -39,3 +39,15 @@ In order to `achieve some business value`
 As a `stakeholder type`         
 I want `some new system feature`           
 
+--- 
+
+FOR 04.27.2017
+
+Create user stories for the following goals: 
+
+1. Searching for data about a subject. 
+2. Searching for data about a place.
+3. Describe the way data were collected (as a data depositor)
+4. Describe the author of a dataset (as a data depositor)
+
+How might you satisfy these? What choices do these stories help clarify or obscure? 
