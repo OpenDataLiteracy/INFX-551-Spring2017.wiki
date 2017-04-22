@@ -1,0 +1,22 @@
+Your final deliverable will consist of the following: 
+
+1. Project definition, scope, and audience (Week 2)
+2. User stories that define stakeholders (Week 4)
+3. Justification for selecting repository software (the system design) (Week 3)
+4. Metadata needs, and proposed schema (Week 5)
+4. Deposit policies (who, what, size, formats, etc.) (Week 7)
+6. Ingest, Transformation, and Preservation Policy (Week 6)
+6. License (Week 8)
+7. Curated datasets (Week 6 we will do an exercise on this, but you will continue to work on this throughout the quarter)
+
+**Summative Evaluation** 
+You will be required to produce a written report that *coherently* brings together each of the pieces described above. How much you build and report on, and how much you choose to describe in a speculative (forward looking) way is up to you. 
+
+For Example:
+
+- You may choose to actually build out and develop a repository. This will require you to actually implement some policies, standards, etc. While you can rely on the end-product being mostly your built system - you should also take care to document your design choices, and any shortcomings that would be addressed in future curation work. 
+
+- You may choose to write a narrative report that extends some aspect of the above requirements in-depth. For example, you may choose to take our `Extract, Transform, Load` model seriously, and build out a workflow based on these steps. 
+
+- You can pitch another idea. I am completely open to innovations - the only requirements are that you engage with the concepts we are discussing in class, and try to somehow implement these in a real world setting.  
+
