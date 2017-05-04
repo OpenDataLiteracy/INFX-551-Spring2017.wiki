@@ -1,5 +1,5 @@
 **Intro**   
-A technical roadmap is a project management tool for planning technical project. They can both document high level goals ("Complete a draft of final paper") as well as organize specific tasks that help you meet those goals ("Write abstract"). When done well, a roadmap will allow you to transparently track your progress towards meeting a goal. Roadmaps also create 'owners' of a specific task - so that 
+A technical roadmap is a project management tool for planning a technical project. They can both document high level goals ("Complete a draft of final paper") as well as organize specific tasks that help you meet those goals ("Write abstract"). When done well, a roadmap will allow you to transparently track your progress towards meeting a goal. Roadmaps also create 'owners' of a specific task - so that 
 
 **Goal**    
 Develop a roadmap to complete your curation protocol. Create owners, create deadlines, and start deciding on data sources (datasets you will curate), and what form you want your final report to take * 
