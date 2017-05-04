@@ -4,10 +4,9 @@ Your final deliverable will consist of the following:
 2. User stories that define stakeholders (Week 4)
 3. Justification for selecting repository software (the system design) (Week 3)
 4. Metadata needs, and proposed schema (Week 5)
-4. Deposit policies (who, what, size, formats, etc.) (Week 7)
-6. Ingest, Transformation, and Preservation Policy (Week 6)
-6. License (Week 8)
-7. Curated datasets (Week 6 we will do an exercise on this, but you will continue to work on this throughout the quarter)
+4. Deposit policies (who, what, size, formats, etc.) (Week 6)
+6. Ingest, Transformation, Licensing, and Preservation Policies (Week 8)
+7. Curated datasets (Week 7 we will do an exercise on this, but you will continue to work on this throughout the quarter)
 
 **Summative Evaluation** 
 You will be required to produce a written report that *coherently* brings together each of the pieces described above. How much you build and report on, and how much you choose to describe in a speculative (forward looking) way is up to you. 
