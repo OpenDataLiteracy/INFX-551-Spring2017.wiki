@@ -15,6 +15,7 @@ Here are some valuable examples:
 - IDEALS - a repository at the University of Illinois has an excellent policy on the preservation gurantees they can make for [particular file formats](https://wiki.illinois.edu/wiki/display/IDEALS/Digital+Preservation+Support+Policy#DigitalPreservationSupportPolicy-Category1)
 
 
+
 **Goal**      
 Establish the policies that will govern deposits for your repository. This should include (at minimum): 
 
