@@ -14,6 +14,6 @@ In this exercise you need to:
 
 | Name 	| Source 	| Size 	| Format 	| Brief Description 	|
 |------	|--------	|------	|--------	|-------------------	|
-|      	|        	|      	|        	|                   	|
+| My awesome dataset     	| data.gov        	| 10mb     	| .csv       	| This is the most amazing dataset evah!                  	|
 |      	|        	|      	|        	|                   	|
 |      	|        	|      	|        	|                   	|
