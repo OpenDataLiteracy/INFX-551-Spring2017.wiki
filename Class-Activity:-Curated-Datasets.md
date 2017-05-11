@@ -6,7 +6,6 @@ In this exercise you need to:
 
 2. Describe normalization / cleaning steps for each dataset - this might include steps you take to define variables (column names), value controls, elimination of whitespace, etc. 
 
-3. When in the deposit / ingest process this will take place? (hint: a diagram here would be very helpful). 
 
 
 <p>
