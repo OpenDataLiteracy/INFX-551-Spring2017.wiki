@@ -19,3 +19,7 @@ For Example:
 
 - You can pitch another idea. I am completely open to innovations - the only requirements are that you engage with the concepts we are discussing in class, and try to somehow implement these in a real world setting.  
 
+**Presentation**
+You will be required in Week 10's class to present a 15-20 minute overview of your protocol. You should plan to explain design choices around each deliverable - but how formal you are (slides, prepared talking points, etc) is up to your group. I will not be grading this as part of your deliverable, but only that you are able to present a coherent overview of the work that you've done over the course of the last 10 weeks (aka - It should be clear that you've been working on this each week and building up an expertise, not faking it at the last minute) 
+
+![PeaceOutBro](https://media.giphy.com/media/xT9DPMkJhMGZtCq6UE/giphy.gif)
