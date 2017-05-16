@@ -9,9 +9,10 @@ Your final deliverable will consist of the following:
 7. Curated datasets (Week 7 we will do an exercise on this, but you will continue to work on this throughout the quarter)
 
 **Summative Evaluation** 
-You will be required to produce a written report that *coherently* brings together each of the pieces described above. How much you build and report on, and how much you choose to describe in a speculative (forward looking) way is up to you. 
+You will be required to produce a written report that *coherently* brings together each of the pieces described above. The details of this report are left to your discretion. The only requirement that you have is to include - at minimum - the elements above. 
 
-For Example:
+**Variations on a theme**    
+Your final deliverable could take many forms.
 
 - You may choose to actually build out and develop a repository. This will require you to actually implement some policies, standards, etc. While you can rely on the end-product being mostly your built system - you should also take care to document your design choices, and any shortcomings that would be addressed in future curation work. 
 
@@ -20,6 +21,4 @@ For Example:
 - You can pitch another idea. I am completely open to innovations - the only requirements are that you engage with the concepts we are discussing in class, and try to somehow implement these in a real world setting.  
 
 **Presentation**        
-In Week 10 you will be required to give us a ~ 15 minute overview of your protocol. At the very minimum you should plan to explain design choices around each deliverable. How formal you make the presentation (slides, prepared talking points, etc) is up to your group. I will not be penalizing informal presentations - but please try to offer a coherent overview of your work. 
-
-![PeaceOutBro](https://media.giphy.com/media/xT9DPMkJhMGZtCq6UE/giphy.gif)
+In Week 10 you will be required to give us a ~ 15 minute overview of your protocol. At the very minimum you should plan to explain design choices around each deliverable. How formal you make the presentation (slides, prepared talking points, etc) is up to your group. I will not be penalize informal presentations - but please try to offer a coherent overview of your work. 
