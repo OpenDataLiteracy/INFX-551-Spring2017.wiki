@@ -16,7 +16,7 @@ The basis for each policy are described below. These are the basic requirements 
 
 
 **Transformation**
-- What steps should be taken to normalize the data? 
+- What steps should be taken to normalize the data? (hint: You could go through something like `common transforms` in Refine and come up with an easy (and exhaustive) template) 
 - - This should include things like: Consistent column (variable) names, standardizing missing or null values, labeling values (by type - e.g. text, number, boolean),
 - What format should the data be stored as? Does this differ from how it should be served to end-users?
 - How will you record, store, and provide end-users information about what changes you've made to a dataset? (e.g. When you migrate file formats, or update the data you could then change the version of the dataset from 1.0 to 2.0? Conversely, you could have an "updated_last" field in your metadata, etc.)
